@@ -1,0 +1,54 @@
+#main {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#zatemnenie {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: rgba(123, 30, 30, 0.5);
+    top: 0;
+    left: 0;
+}
+
+#zatemnenie:target {
+    display: block;
+}
+
+#okno {
+    width: 300px;
+    height: 80px;
+    text-align: center;
+    padding: 15px;
+    border: 3px solid #1d1d32;
+    border-radius: 10px;
+    color: #232350;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    background: #ff2929;
+}
+
+.close {
+    display: inline-block;
+    border: 1px solid #222234;
+    color: #17174d;
+    padding: 0 10px;
+    margin: 10px;
+    text-decoration: none;
+    background: #ff9898;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.close:hover {
+    background: #7575e7;
+}
